@@ -6,5 +6,11 @@ Returns a collection of relevant Posts matching a specified query.
 https://localhost/0.1/posts
 
 ### Parameters
-* media_id [required] 
+* media_id (required)
+ID of media which post is posted to.
 
+* from (required) 
+Time in second. Posts with posted_at property greater than and equal to this value will be returned.
+
+* to (required)
+Time in second. Posts with posted_at property less than and equal to this value will be returned.
