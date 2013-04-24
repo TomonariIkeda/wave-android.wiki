@@ -1,3 +1,41 @@
+## POST users
+
+Create user.
+
+####  Resource URL
+https://localhost/0.1/users
+
+### Parameters
+* user_name (required)  
+user name
+
+### Example Request
+curl -i -X POST -H 'ontent-Type: application/json' -d '{"user_name": "tomo"}' http://localhost:3000/0.1/users
+
+    Status: 201 Created
+    {
+      "user_id": "7a67e790-acc9-11e2-84c8-211d138a9724"
+    }
+
+## GET users
+
+Retrieve user by user_id.
+
+####  Resource URL
+https://localhost/0.1/user/:user_id
+
+### Parameters
+NONE
+
+### Example Request
+curl -i -X GET "http://localhost:3000/0.1/users/f2685680-ab25-11e2-9386-bb93a2fa9342
+
+    {
+        "user_id": "f2685680-ab25-11e2-9386-bb93a2fa9342",
+        "user_name": "tomo"
+    }
+
+
 ## GET posts
 
 Returns a collection of relevant Posts matching a specified query.
