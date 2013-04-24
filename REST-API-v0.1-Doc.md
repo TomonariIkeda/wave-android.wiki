@@ -14,3 +14,14 @@ Time in second. Posts with posted_at property greater than and equal to this val
 
 * to (required)
 Time in second. Posts with posted_at property less than and equal to this value will be returned.
+
+## POST posts
+
+Create new post data.
+
+####  Resource URL
+https://localhost/0.1/posts
+
+### Parameters
+* media_id (required)
+ID of media which post is posted to.
