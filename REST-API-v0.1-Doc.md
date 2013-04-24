@@ -15,6 +15,10 @@ Time in second. Posts with posted_at property greater than and equal to this val
 * to (required)
 Time in second. Posts with posted_at property less than and equal to this value will be returned.
 
+### Example Request
+curl -i -X GET http://localhost:3000/0.1/posts
+
+
 ## POST posts
 
 Create new post data.
