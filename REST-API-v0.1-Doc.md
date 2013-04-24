@@ -18,15 +18,20 @@ Time in second. Posts with posted_at property less than and equal to this value 
 ### Example Request
 curl -i -X GET "http://localhost:3000/0.1/posts?meida_id=f2685680-ab25-11e2-9386-bb93a2fa9342&from=8&to=12"
 
-{
-"Posts":[
-{
-  "text": "hello world!",
-  "user_name": "tomo",
-  "posted_at": 8
-}
-]
-}
+    {
+      "Posts":[
+        {
+          "text": "hello world!",
+          "user_name": "tomo",
+          "posted_at": 8
+        },
+        {
+          "text": "I love Wave.",
+          "user_name": "smith",
+          "posted_at": 8
+        }
+      ]
+    }
 
 ## POST posts
 
