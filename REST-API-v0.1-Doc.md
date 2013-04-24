@@ -28,7 +28,7 @@ https://localhost/0.1/user/:user_id
 NONE
 
 ### Example Request
-curl -i -X GET "http://localhost:3000/0.1/users/f2685680-ab25-11e2-9386-bb93a2fa9342
+curl -i -X GET "http://localhost:3000/0.1/users/f2685680-ab25-11e2-9386-bb93a2fa9342"
 
     {
         "user_id": "f2685680-ab25-11e2-9386-bb93a2fa9342",
