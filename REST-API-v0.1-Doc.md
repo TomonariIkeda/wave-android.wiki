@@ -81,16 +81,16 @@ Create new post data.
 https://localhost/0.1/posts
 
 ### Parameters
-* media_id (required)
+* media_id (required)  
 ID of media which post is posted to.
 
-* user_id (required)
+* user_id (required)  
 ID of user which post belongs to.
 
-* text (required)
+* text (required)  
 Text of this post.
 
-* posted_at (required)
+* posted_at (required)  
 Time in second that indicates at which position of media this post is posted.
 
 ### Example Request
