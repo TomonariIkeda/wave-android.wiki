@@ -54,7 +54,7 @@ Time in second. Posts with posted_at property greater than and equal to this val
 Time in second. Posts with posted_at property less than and equal to this value will be returned.
 
 ### Example Request
-curl -i -X GET "http://localhost:3000/0.1/posts?meida_id=f2685680-ab25-11e2-9386-bb93a2fa9342&from=8&to=12"
+curl -i -X GET "http://localhost:3000/0.1/posts?media_id=f2685680-ab25-11e2-9386-bb93a2fa9342&from=8&to=12"
 
     {
       "Posts":[
