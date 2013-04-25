@@ -35,6 +35,24 @@ curl -i -X GET "http://localhost:3000/0.1/users/f2685680-ab25-11e2-9386-bb93a2fa
         "user_name": "tomo"
     }
 
+## PUT users
+
+Update user.
+
+####  Resource URL
+https://localhost/0.1/users/:user_id
+
+### Parameters
+* user_thumb (optional)  
+Thumbnail profile image of user. Image data must be Base64 encoded. For more information, see [Transferring Binary Data Type Values in JSON](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DataFormat.html).
+
+### Example Request
+curl -i -X PUT -H 'content-Type: application/json' -d '{"user_thumb": "/9j/4QAYR..lH1xljyOP//Z"}' http://localhost:3000/0.1/users/56656680-ad49-11e2-9431-1deab5f008b7
+
+    Status: 200 OK
+    {
+      "user_id": "56656680-ad49-11e2-9431-1deab5f008b7"
+    }
 
 ## GET posts
 
