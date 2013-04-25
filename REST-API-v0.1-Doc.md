@@ -83,3 +83,20 @@ https://localhost/0.1/posts
 ### Parameters
 * media_id (required)
 ID of media which post is posted to.
+
+* user_id (required)
+ID of user which post belongs to.
+
+* text (required)
+Text of this post.
+
+* posted_at (required)
+Time in second that indicates at which position of media this post is posted.
+
+### Example Request
+curl -i -X POST -H 'ontent-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "user_id": "7a67e790-acc9-11e2-84c8-211d138a9724", "text": "Hello Wave!!", "posted_at": "10"}' http://localhost:3000/0.1/posts
+
+    Status: 201 Created
+    {
+      "post_id": "7a67e790-acc9-11e2-84c8-211d138a9724"
+    }
