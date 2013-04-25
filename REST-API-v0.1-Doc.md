@@ -59,13 +59,15 @@ curl -i -X GET "http://localhost:3000/0.1/posts?media_id=f2685680-ab25-11e2-9386
     {
       "Posts":[
         {
-          "text": "hello world!",
           "user_name": "tomo",
+          "user_thumb": "Cf0E+DTX ... rn1xf5Luf/9k=",
+          "text": "hello world!",
           "posted_at": 8
         },
         {
-          "text": "I love Wave.",
           "user_name": "smith",
+          "user_thumb": "Cf0E+DTX ... rn1xf5Luf/9k=",
+          "text": "I love Wave.",
           "posted_at": 8
         }
       ]
