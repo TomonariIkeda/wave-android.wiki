@@ -111,6 +111,9 @@ Text of this post.
 * posted_at (required)  
 Time in second that indicates at which position of media this post is posted.
 
+* y (required)  
+Y coordinate of this post.
+
 ### Example Request
 curl -i -X POST -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "user_id": "7a67e790-acc9-11e2-84c8-211d138a9724", "text": "Hello Wave!!", "posted_at": "10"}' http://localhost:3000/0.1/posts
 
