@@ -43,8 +43,14 @@ Update user.
 https://localhost/0.1/users/:user_id
 
 ### Parameters
-* user_thumb (optional)  
-Thumbnail profile image of user. Image data must be Base64 encoded. For more information, see [Transferring Binary Data Type Values in JSON](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DataFormat.html).
+* small_user_thumb (optional) 
+Small profile image of user (50px x 50px).
+
+* medium_user_thumb (optional) 
+Medium profile image of user (70px x 70px).
+
+* large_user_thumb (optional)  
+Large profile image of user (100px x 100px). Image data must be Base64 encoded. For more information, see [Transferring Binary Data Type Values in JSON](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DataFormat.html).
 
 ### Example Request
 curl -i -X PUT -H 'content-Type: application/json' -d '{"user_thumb": "/9j/4QAYR..lH1xljyOP//Z"}' http://localhost:3000/0.1/users/56656680-ad49-11e2-9431-1deab5f008b7
