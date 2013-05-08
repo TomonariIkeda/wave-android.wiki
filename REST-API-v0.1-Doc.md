@@ -94,7 +94,9 @@ curl -i -X GET "http://localhost:3000/0.1/posts?media_id=f2685680-ab25-11e2-9386
           "text": "I love Wave.",
           "posted_at": 8
         }
-      ]
+      ],
+      "from":8,
+      "to":8
     }
 
 ## POST posts
