@@ -62,7 +62,7 @@ curl -i -X PUT -H 'content-Type: application/json' -d '{"user_thumb": "/9j/4QAYR
 
 ## GET posts
 
-Returns a collection of relevant Posts matching a specified query.
+Returns a collection of relevant Posts matching a specified query. The results are returned in ascending order.
 
 ####  Resource URL
 https://localhost/0.1/posts
