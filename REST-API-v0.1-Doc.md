@@ -14,7 +14,7 @@ media id
 elapsed time of media in seconds.
 
 ### Example Request
-curl -i -X POST -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "count_at": "15"}' http://localhost:3000/0.1/post_counts
+curl -i -X PUT -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "count_at": "15"}' http://localhost:3000/0.1/post_counts
 
     Status: 200 OK
     {
