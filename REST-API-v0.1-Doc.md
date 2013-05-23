@@ -8,6 +8,7 @@ https://localhost/0.1/post_counts/:media_id
 ### Parameters
 * count_at (optional)  
 Column index of indicator. Must be in range of 0 to 12.
+Returns every counts of columns when omitted.
 
 ### Example Request
 curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342?count_at=10"
