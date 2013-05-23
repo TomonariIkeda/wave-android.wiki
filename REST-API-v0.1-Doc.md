@@ -6,14 +6,14 @@ Retrieve post count at specified column index.
 https://localhost/0.1/post_counts/:media_id
 
 ### Parameters
-* column_index (optional)  
+* count_at (optional)  
 Column index of indicator. Must be in range of 0 to 12.
 
 ### Example Request
-curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342?column_index=10"
+curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342?count_at=10"
 
     {
-        "column_index": "12",
+        "count_at": "12",
         "count": "123"
     }
 
@@ -30,11 +30,11 @@ https://localhost/0.1/post_counts
 * media_id (required)  
 media id
 
-* column_index (required)  
+* count_at (required)  
 Column index of indicator. Must be in range of 0 to 12.
 
 ### Example Request
-curl -i -X PUT -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "column_index": "8"}' http://localhost:3000/0.1/post_counts
+curl -i -X PUT -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "count_at": "8"}' http://localhost:3000/0.1/post_counts
 
     Status: 200 OK
     {
