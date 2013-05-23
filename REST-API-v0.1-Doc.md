@@ -7,9 +7,6 @@ If no record with post_count_id is found, the new record will be created.
 https://localhost/0.1/post_counts
 
 ### Parameters
-* post_count_id (required)  
-post_count id
-
 * media_id (required)  
 media id
 
@@ -17,7 +14,7 @@ media id
 elapsed time of media in seconds.
 
 ### Example Request
-curl -i -X POST -H 'content-Type: application/json' -d '{"post_count_id": "7a67e790-acc9-11e2-84c8-211d138a9724", "media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342"}' http://localhost:3000/0.1/post_counts
+curl -i -X POST -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "count_at": "15"}' http://localhost:3000/0.1/post_counts
 
     Status: 200 OK
     {
