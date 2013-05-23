@@ -1,3 +1,23 @@
+## GET post_counts
+
+Retrieve post count at specified time.
+
+####  Resource URL
+https://localhost/0.1/post_counts/:media_id
+
+### Parameters
+* count_at (required)  
+elapsed time of media in seconds.
+
+### Example Request
+curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342?count_at=15"
+
+    {
+        "count_at": "15",
+        "count": "123"
+    }
+
+
 ## PUT post_counts
 
 Increment count of posts at given elapsed time by one atomically.
