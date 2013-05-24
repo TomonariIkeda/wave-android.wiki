@@ -13,11 +13,39 @@ Returns every counts of columns when omitted.
 ### Example Request
 curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342?count_at=10"
 
+    Status: 200 OK
     {
-        "count_at": "12",
-        "count": "123"
+      "counts": [
+        {
+          "count_at": "10",
+          "count": "17"
+        }
+      ]
     }
 
+curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342?count_at=10"
+
+    Status: 200 OK
+    {
+      "counts": [
+        {
+          "count_at": "5",
+          "count": "2"
+        },
+        {
+          "count_at": "6",
+          "count": "2"
+        },
+        {
+          "count_at": "7",
+          "count": "4"
+        },
+        {
+          "count_at": "8",
+          "count": "1"
+        }
+      ]
+    }
 
 ## PUT post_counts
 
