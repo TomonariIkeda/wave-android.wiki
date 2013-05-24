@@ -23,7 +23,7 @@ curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb
       ]
     }
 
-curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342?count_at=10"
+curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342"
 
     Status: 200 OK
     {
