@@ -6,18 +6,18 @@ Retrieve post count at specified column index.
 https://localhost/0.1/post_counts/:media_id
 
 ### Parameters
-* count_at (optional)  
-Column index of indicator. Must be in range of 0 to 12.
+* indicator_index (optional)  
+Column number of indicator. Must be in range of 0 to 12.
 Returns every counts of columns when omitted.
 
 ### Example Request
-curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342?count_at=10"
+curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb93a2fa9342?indicator_index=10"
 
     Status: 200 OK
     {
       "counts": [
         {
-          "count_at": "10",
+          "indicator_index": "10",
           "count": "17"
         }
       ]
@@ -29,19 +29,19 @@ curl -i -X GET "http://localhost:3000/0.1/post_counts/f2685680-ab25-11e2-9386-bb
     {
       "counts": [
         {
-          "count_at": "5",
+          "indicator_index": "5",
           "count": "2"
         },
         {
-          "count_at": "6",
+          "indicator_index": "6",
           "count": "2"
         },
         {
-          "count_at": "7",
+          "indicator_index": "7",
           "count": "4"
         },
         {
-          "count_at": "8",
+          "indicator_index": "8",
           "count": "1"
         }
       ]
@@ -59,16 +59,16 @@ https://localhost/0.1/post_counts
 * media_id (required)  
 media id
 
-* count_at (required)  
-Column index of indicator. Must be in range of 0 to 12.
+* indicator_index (required)  
+Column number of indicator. Must be in range of 0 to 12.
 
 ### Example Request
-curl -i -X PUT -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "count_at": "8"}' http://localhost:3000/0.1/post_counts
+curl -i -X PUT -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "indicator_index": "8"}' http://localhost:3000/0.1/post_counts
 
     Status: 200 OK
     {
       "post_count_id": "7a67e790-acc9-11e2-84c8-211d138a9724",
-      "count_at": "3",
+      "indicator_index": "3",
       "count": "2135"
     }
 
@@ -197,6 +197,9 @@ Time in second that indicates at which position of media this post is posted.
 
 * y (required)  
 Y coordinate of this post.
+
+* indicator_index (optional)
+inclement post count at specified index of indicator.
 
 ### Example Request
 curl -i -X POST -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab25-11e2-9386-bb93a2fa9342", "user_id": "7a67e790-acc9-11e2-84c8-211d138a9724", "text": "Hello Wave!!", "posted_at": "10", "y": "135"}' http://localhost:3000/0.1/posts
