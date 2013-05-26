@@ -67,7 +67,9 @@ curl -i -X PUT -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab
 
     Status: 200 OK
     {
-      "post_count_id": "7a67e790-acc9-11e2-84c8-211d138a9724"
+      "post_count_id": "7a67e790-acc9-11e2-84c8-211d138a9724",
+      "count_at": "3",
+      "count": "2135"
     }
 
 
