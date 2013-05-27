@@ -79,19 +79,58 @@ curl -i -X PUT -H 'content-Type: application/json' -d '{"media_id": "f2685680-ab
 Create user.
 
 ####  Resource URL
-https://localhost/0.1/users
+https://api.wave-i.com/0.1/users
 
 ### Parameters
-* user_name (required)  
+* username (required)  
 user name
 
 ### Example Request
-curl -i -X POST -H 'content-Type: application/json' -d '{"user_name": "tomo"}' http://localhost:3000/0.1/users
+    curl -i -X POST \
+      -H "X-Wave-REST-API-Key: ${REST_API_KEY}"
+      -H "content-Type: application/json" \ 
+      -d '{"username": "tomo", "password":"c38dah67x"}' \
+      https://api.wave-i.com/0.1/users
+
+### Example Response
 
     Status: 201 Created
     {
-      "user_id": "7a67e790-acc9-11e2-84c8-211d138a9724"
+      "userId": "7a67e790-acc9-11e2-84c8-211d138a9724",
+      "sessionToken": "mxi3857xkds093klcixlme21"
     }
+
+
+## GET login
+
+Let user login after sign up.
+
+####  Resource URL
+https://api.wave-i.com/0.1/login
+
+### Parameters
+* username (required)  
+user name
+
+* password (required)  
+password of user
+
+### Example Request
+    curl -X GET \
+      -H "X-Wave-REST-API-Key: ${REST_API_KEY}"
+      -G \ 
+      --data-urlencode 'username=tomo' \
+      --data-urlencode 'password=c38dah67x' \
+      https://api.wave-i.com/0.1/login
+
+### Example Response
+
+    Status: 200 OK
+    {
+      "userId": "7a67e790-acc9-11e2-84c8-211d138a9724",
+      "sessionToken": "mxi3857xkds093klcixlme21"
+    }
+
 
 ## GET users
 
@@ -104,19 +143,24 @@ https://localhost/0.1/user/:user_id
 NONE
 
 ### Example Request
-curl -i -X GET "http://localhost:3000/0.1/users/f2685680-ab25-11e2-9386-bb93a2fa9342"
+    curl -X GET \
+      -H "X-Wave-REST-API-Key: ${REST_API_KEY}"
+      https://api.wave-i.com/0.1/users/f2685680-ab25-11e2-9386-bb93a2fa9342
 
+### Example Response
+
+    Status: 200 OK
     {
-        "user_id": "f2685680-ab25-11e2-9386-bb93a2fa9342",
-        "user_name": "tomo"
+      "userId": "7a67e790-acc9-11e2-84c8-211d138a9724"
     }
+
 
 ## PUT users
 
 Update user.
 
 ####  Resource URL
-https://localhost/0.1/users/:user_id
+https://api.wave-i.com/0.1/users/:user_id
 
 ### Parameters
 * small_user_thumb (optional) 
@@ -129,12 +173,21 @@ Medium profile image of user (70px x 70px).
 Large profile image of user (100px x 100px). Image data must be Base64 encoded. For more information, see [Transferring Binary Data Type Values in JSON](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DataFormat.html).
 
 ### Example Request
-curl -i -X PUT -H 'content-Type: application/json' -d '{"user_thumb": "/9j/4QAYR..lH1xljyOP//Z"}' http://localhost:3000/0.1/users/56656680-ad49-11e2-9431-1deab5f008b7
+curl -i -X PUT   http://localhost:3000/0.1/users/56656680-ad49-11e2-9431-1deab5f008b7
+    curl -X PUT \
+      -H "X-Wave-REST-API-Key: ${REST_API_KEY}" \
+      -H "X-Wave-Session-Token: mxi3857xkds093klcixlme21"
+      -H "content-Type: application/json" \
+      -d '{"user_thumb": "/9j/4QAYR..lH1xljyOP//Z"}' \
+      https://api.wave-i.com/0.1/users/f2685680-ab25-11e2-9386-bb93a2fa9342
+
+### Example Response
 
     Status: 200 OK
     {
-      "user_id": "56656680-ad49-11e2-9431-1deab5f008b7"
+      "userId": "56656680-ad49-11e2-9431-1deab5f008b7"
     }
+
 
 ## GET posts
 
