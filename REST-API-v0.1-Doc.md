@@ -134,24 +134,34 @@ password of user
 
 ## GET users
 
-Retrieve user by user_id.
+Retrieve user.
 
 ####  Resource URL
-https://localhost/0.1/user/:user_id
+https://localhost/0.1/users
 
 ### Parameters
-NONE
+* where (optional)
+JSON-encoded query constraints. 
+Currently supports following constraints:
+{"username": "tomo"}
+{"email": "tomo@example.com"}
 
 ### Example Request
     curl -X GET \
       -H "X-Wave-REST-API-Key: ${REST_API_KEY}"
-      https://api.wave-i.com/0.1/users/f2685680-ab25-11e2-9386-bb93a2fa9342
+      -G \
+      --data-urlencode 'where={"username": "tomo"}' \
+      https://api.wave-i.com/0.1/users
 
 ### Example Response
 
     Status: 200 OK
     {
-      "userId": "7a67e790-acc9-11e2-84c8-211d138a9724"
+    }
+    
+    Status: 200 OK
+    {
+      "username": "tomo"
     }
 
 
