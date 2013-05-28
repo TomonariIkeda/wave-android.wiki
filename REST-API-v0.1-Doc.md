@@ -141,9 +141,9 @@ https://localhost/0.1/users
 
 ### Parameters
 * where (optional)
-JSON-encoded query constraints. 
-Currently supports following constraints:
-{"username": "tomo"}
+JSON-encoded query constraints.  
+Currently supports following constraints:  
+{"username": "tomo"}  
 {"email": "tomo@example.com"}
 
 ### Example Request
