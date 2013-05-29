@@ -85,11 +85,20 @@ https://api.wave-i.com/0.1/users
 * username (required)  
 user name
 
+* email (required)  
+email
+
+* password (required)
+password
+
+* thumbnail (optional)
+Base64 encoded user thumbnail image(160x160).
+
 ### Example Request
     curl -i -X POST \
       -H "X-Wave-REST-API-Key: ${REST_API_KEY}"
       -H "content-Type: application/json" \ 
-      -d '{"username": "tomo", "password":"c38dah67x"}' \
+      -d '{"username": "tomo", "email": "tomo@wave-i.com", "password":"c38dah67x", "thumbnail":"/9j/4QAYR..lH1xljyOP//Z"}' \
       https://api.wave-i.com/0.1/users
 
 ### Example Response
@@ -97,7 +106,7 @@ user name
     Status: 201 Created
     {
       "userId": "7a67e790-acc9-11e2-84c8-211d138a9724",
-      "sessionToken": "mxi3857xkds093klcixlme21"
+      "sessionToken": "7a67e790-acc9-11e2-84c8-211d138a9724"
     }
 
 
